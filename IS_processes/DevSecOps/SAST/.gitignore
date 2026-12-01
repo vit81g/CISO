@@ -1,0 +1,13 @@
+# Sensitive outputs — keep them outside this repository anyway
+reports/
+extracted_sources/
+appsec-*/
+*.pcap
+*.pcapng
+*.sarif
+*.pem
+*.key
+.env
+.env.*
+__pycache__/
+.venv/

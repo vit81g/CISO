@@ -1,0 +1,13 @@
+digraph G {
+ graph [bgcolor="#F6F8FC", pad="0.3", rankdir=LR, nodesep="0.32", fontname="DejaVu Sans", labelloc=t, label="ОТ СРАБАТЫВАНИЯ К РЕШЕНИЮ", fontsize=20, fontcolor="#142B45"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#B6C9DB",fillcolor="#FFFFFF",fontcolor="#142B45",margin="0.2,0.13"];
+ edge [color="#64819C",penwidth=1.5,arrowsize=.7,fontname="DejaVu Sans",fontsize=10];
+ a [label="Отчёт\nсканера",fillcolor="#DCEAF8"];
+ b [label="Проверка\nполноты"];
+ c [label="Ручная\nверификация"];
+ d [label="Подтверждено\nОценка риска",fillcolor="#FFF0D5"];
+ e [label="Ложная /\nнеприменимая",fillcolor="#E1F1E9"];
+ f [label="Ошибка /\nнеполный охват",fillcolor="#F8E1DF"];
+ g [label="Реестр\nи повторный тест",fillcolor="#DCEAF8"];
+ a -> b -> c; b -> f; c -> d; c -> e; d -> g; e -> g; f -> b [style=dashed,constraint=false];
+}

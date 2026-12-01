@@ -1,0 +1,14 @@
+digraph G {
+ graph [bgcolor="#F6F8FC", pad="0.35", nodesep="0.35", ranksep="0.55", fontname="DejaVu Sans", labelloc=t, label="APPSEC  /  ПРОЦЕСС ПРОВЕРКИ", fontsize=22, fontcolor="#142B45"];
+ node [shape=box, style="rounded,filled", color="#B6C9DB", fillcolor="#FFFFFF", fontname="DejaVu Sans", fontsize=13, fontcolor="#142B45", margin="0.22,0.14"];
+ edge [color="#64819C", penwidth=1.6, arrowsize=.8, fontname="DejaVu Sans", fontsize=10];
+ a [label="01  Подготовка\nScope · версия · изоляция",fillcolor="#DCEAF8"];
+ b [label="02  Статический этап\nSAST · SCA · Secrets · IaC · AV",fillcolor="#DCEAF8"];
+ c [label="03  Верификация\nКонтекст · применимость · дубликаты"];
+ d [label="04  Динамический этап\nDAST · API · Runtime",fillcolor="#FFF0D5"];
+ e [label="05  Реестр и решение\nРиски · требования · сроки",fillcolor="#DCEAF8"];
+ f [label="06  Исправление и повторная проверка",fillcolor="#E1F1E9"];
+ a -> b -> c -> d -> e -> f;
+ c -> e [label="если DAST не разрешён",style=dashed];
+ f -> b [label="новая версия",constraint=false,style=dashed];
+}
