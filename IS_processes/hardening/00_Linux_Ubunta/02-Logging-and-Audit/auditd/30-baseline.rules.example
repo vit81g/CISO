@@ -1,0 +1,16 @@
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/sudoers -p wa -k sudo_config
+-w /etc/sudoers.d/ -p wa -k sudo_config
+-w /etc/ssh/ -p wa -k ssh_config
+-w /etc/pam.d/ -p wa -k pam_config
+-w /etc/fail2ban/ -p wa -k fail2ban_config
+-w /etc/audit/ -p wa -k audit_config
+-w /etc/rsyslog.conf -p wa -k logging_config
+-w /etc/rsyslog.d/ -p wa -k logging_config
+-w /etc/systemd/system/ -p wa -k persistence
+-w /etc/cron.d/ -p wa -k persistence
+-w /etc/netplan/ -p wa -k network_config
+-a always,exit -F arch=b64 -S execve,execveat -F euid=0 -F auid>=1000 -F auid!=unset -k privileged_commands

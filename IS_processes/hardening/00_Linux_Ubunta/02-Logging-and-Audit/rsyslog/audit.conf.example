@@ -1,0 +1,4 @@
+# Replace 192.0.2.50 and 514 with the actual collector endpoint.
+module(load="imfile")
+input(type="imfile" File="/var/log/audit/audit.log" Tag="tag_audit_log:" Severity="info" Facility="local6" PersistStateInterval="100")
+local6.* action(type="omfwd" target="192.0.2.50" port="514" protocol="tcp" action.resumeRetryCount="-1" queue.type="LinkedList" queue.filename="kuma_audit" queue.maxDiskSpace="1g" queue.saveOnShutdown="on")

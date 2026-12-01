@@ -1,0 +1,14 @@
+*.pem
+*.key
+*.pfx
+*.p12
+*.deb
+*.lic
+*.log
+.env
+.env.*
+env/
+.ssh/
+id_rsa*
+id_ed25519*
+*.local-secret

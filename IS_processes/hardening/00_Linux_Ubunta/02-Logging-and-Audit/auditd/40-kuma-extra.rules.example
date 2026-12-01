@@ -1,0 +1,60 @@
+# root authorized_keys
+-w /root/.ssh/authorized_keys -p wa -k rootkey
+
+# motd audit
+-w /etc/update-motd.d/ -p wa -k motd
+
+# udev audit
+-w /etc/udev/rules.d/ -p wa -k udev
+
+# xdg audit
+-w /etc/xdg/autostart/ -p wa -k xdg
+-w /usr/share/autostart/ -p wa -k xdg
+
+# Package Manager (APT/YUM/DNF)
+-w /etc/apt/apt.conf.d/ -p wa -k package_man
+
+# exta systemd
+-w /usr/lib/systemd/ -p wa -k systemd
+-w /usr/local/lib/systemd/ -p wa -k systemd
+-w /usr/local/share/systemd/user -p wa -k systemd_user
+-w /usr/share/systemd/user  -p wa -k systemd_user
+
+# setcap audit
+-w /usr/sbin/setcap -p x -k setcap
+
+# rc audit
+-w /etc/rc.local -p wa -k rclocal
+
+## extra Shell/profile configurations
+-w /etc/bash.bashrc -p wa -k shell_profiles
+-w /etc/bash.bash_logout -p wa -k shell_profiles
+-w /root/.profile -p wa -k shell_profiles
+-w /root/.bashrc -p wa -k shell_profiles
+-w /root/.bash_logout -p wa -k shell_profiles
+-w /root/.bash_profile -p wa -k shell_profiles
+-w /root/.bash_login -p wa -k shell_profiles
+
+# extra search files
+-w /usr/bin/find -p x -k T1083_File_And_DIrectory_Discovery
+
+## Kernel Related Events
+-w /usr/sbin/modprobe -p x -k T1547_Boot_or_Logon_Autostart_Execution
+-w /usr/sbin/insmod -p x -k T1547_Boot_or_Logon_Autostart_Execution
+-w /usr/sbin/lsmod -p x -k T1547_Boot_or_Logon_Autostart_Execution
+-w /usr/sbin/rmmod -p x -k T1547_Boot_or_Logon_Autostart_Execution
+-w /usr/sbin/modinfo -p x -k T1547_Boot_or_Logon_Autostart_Execution
+-w /etc/modprobe.conf -p wa -k T1547.006_6
+-w /etc/sysctl.conf -p wa -k sysctl
+
+# extra file manipulation
+-w /usr/bin/ftp -p x -k T1105_remote_file_copy
+-w /usr/bin/sftp -p x -k T1105_remote_file_copy
+-w /usr/bin/rsync -p x -k T1105_remote_file_copy
+-w /usr/bin/cp -p x -k T1005_Data_from_Local_System
+-w /usr/bin/dd -p x -k T1005_Data_from_Local_System
+-a always,exit -F arch=b32 -S execve -S execveat -F exe=/usr/bin/shred -k T1070.004_1
+-a always,exit -F arch=b64 -S execve -S execveat -F exe=/usr/bin/shred -k T1070.004_2
+
+# split cmd audit
+-w /usr/bin/split -p x -k split
