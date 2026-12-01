@@ -1,0 +1,433 @@
+Добавить
+89.255.103.251 - old work
+141.101.184.4
+213.24.116.190 new msk
+85.235.182.42  new msk
+89.255.117.6
+
+
+squid логи
+/var/log/squid/access.log
+
+добавление IP
+/etc/fail2ban/jail.local внести изменения в строку :
+ignoreip = <ip/24> <new_ip>
+systemctl restart fail2ban
+root@5119499-cw42795:/etc/fail2ban# fail2ban-client get squid ignoreip
+These IP addresses/networks are ignored:
+|- 141.101.184.0/24
+|- 89.255.103.0/24
+|- 87.249.22.122
+`- 213.24.116.190
+
+
+Публичный IP 185.166.197.164
+cw42795
+ulgb$PxTVPc0
+ubHs8+GA.wB9?L
+
+
+Создание пользователя :
+htpasswd /etc/squid/passwords <username>
+далее ввести пароль
+
+порт прокси :
+8888
+
+fail2ban:
+код 200 - правильная авторизация
+
+cd /etc/fail2ban/
+17:00 
+для добавления IP сначала правим jail.conf:
+vi jail.conf
+
+потом его (jail.conf) копируем на jail.local
+vi jail.local (что бы редактировать, службу надо  гасить)
+
+89.255.103.251
+
+
+[squid]
+ignoreip = (сюда добавить наши ip)
+
+посмотреть кто сейчас заблокирован:
+iptables --list
+
+смотреть пользователей подклбченных
+tail -f /var/log/squid/access.log.1
+(проверка входа)
+
+tail -f /var/log/squid/access.log.1
+
+tail -f имя_файла | grep "error"
+
+проверка блокировок IP
+tail -f /var/log/fail2ban.log
+
+Для пользователей 25:00
+1. только google chrome
+2. mobile proxy manager
+3. в настройках mpm создаем новый proxy
+название gptchat
+тип прокси: http
+хост: 185.166.197.164 порт: 8888
+юзер: <username> 
+пароль: <password из bearpass>
+
+
+Пользователь включает mobile proxy manager https://chromewebstore.google.com/detail/mobile-proxy-manager/lhbdhjhflkejgkkhlgacbaogbaaollac?hl=ru
+для работы
+Пользователь работает с чатом
+
+htpasswd /etc/squid/passwords
+
+p.pahomov
+0XDZUxc_uPlU
+
+a.savaytan
+f5_S4Lw^Q3oJ
+
+v.shelehov
+^48mmhIo&l&f
+
+v.perepelicina
+-7754Dw$lLo%
+
+
+u_golovleva 
+IV4_!7y_
+
+e_zhidkova
+1SCd_t-l
+
+v_barsov
+$Yvlv7%p
+
+k_zhiglov
+&UoFp03t
+
+a_koshelev
+L8g4P9r$
+
+d_antipov
+%E2faNl&
+
+a_smerdev
+X2_eG&_e
+
+k_voronenkova
+2Y!h64_w
+
+d_shelkunov
+VxPa&S3s
+
+Федянин, Никулин, Кузьмина. Габдрафикова, Петр Григорьев, Артем Барменков, Дима Кондратьев, Игорь Урюпин, Матросов Владимир
+
+htpasswd /etc/squid/passwords 
+
+Федянин Алексей Ильич +
+a.fedyanin
+Ohj&Hf5
+Ohj&Hf5
+
+test_afedyanin
+
+
+Никулин Андрей Алексеевич +
+a.nikulin
+a.nikulin@port.one
+Bf1%9ZAZ
+
+Кузьмина Нина Евгеньевна +
+n.kuzmina
+n.kuzmina@port.one
+_hGdO98x
+
+Габдрафикова Екатерина Александровна +
+E.Gabdrafikova
+E.Gabdrafikova@port.one
+AP0V&jn^
+
+old Григорьев Петр Николаевич + (но действует, обновил)
+p.grigorev
+oN0mS@ug
+ 
+Барменков Артём Сергеевич +
+a.barmenkov
+4_GZw^P2
+
+Кондратьев Дмитрий Анатольевич +
+da.Kondratyev
+da.Kondratyev@port.one
+08Z~pSSw
+
+Урюпин Игорь Евгеньевич +
+i.uriupin
+i.uriupin@port.one
+3zfTe~ma
+
+Матросов Владимир Леонидович +
+v.matrosov
+v.matrosov@port.one
+N-n7h4Qt
+
+Красиков Евгений Дмитриевич +
+e.krasikov
+e_krasikov
+e.krasikov@cplus.ru
+D4bh-8FI
+
+
+Елисов Сергей Владимирович +
+s.elisov
+s_elisov
+e.krasikov@cplus.ru
+1RgLyVM-
+
+Смирнов Александр Валентинович +
+av.smirnov
+av_smirnov
+a.smirnov@cplus.ru
+V$wKq3v!
+
+
+Симушков Андрей Михайлович +
+a.simushkov
+a_simushkov
+a.simushkov@cplus.ru
+nU611C%S
+
+
+Головлева Ульяна Георгиевна
+u.golovleva@cplus.ru
+u_golovleva
+IV4_!7y_
+
+Жидкова Екатерина Викторовна
+e.zhidkova@cplus.ru
+e_zhidkova
+1SCd_t-l
+
+Барсов Валерий Викторович
+v.barsov@cplus.ru
+v_barsov
+$Yvlv7%p
+
+
+Жиглов Кирилл Александрович
+k.zhiglov@cplus.ru
+k_zhiglov
+&UoFp03t
+
+Кошелев Александр Сергеевич
+a.koshelev@cplus.ru
+a_koshelev
+L8g4P9r$
+
+Антипов Денис Александрович
+d.antipov@cplus.ru
+d_antipov
+%E2faNl&
+
+Смердев Артем Дмитриевич
+a.smerdev@cplus.ru
+a_smerdev
+X2_eG&_e
+
+Вороненкова Ксения Сергеевна
+k.voronenkova@cplus.ru
+k_voronenkova
+2Y!h64_w
+
+Коряковцев Илья Викторович
+i.Koriakovtsev@cplus.ru
+i_koriakovtsev
+EBNj&t4
+9oA~y8gA&F
+
+Устименко Виталий Сергеевич
+v_ustimenko
+R9_jCax%
+
+Григорьев Петр Николаевич
+p_grigorev
+dRf3uq@Z
+
+Сарычева Анна Валентиновна
+a.sarycheva
+P9eb-Zm0
+
+Мозок Анастасия Михайловна
+a.mozok
+jr!YV7T~
+
+Жилова Ирина Сергеевна
+i.zhilova
+yVeBI~R7
+
+Игнатов Юрий Алексеевич
+y.ignatov
+PGs3$l-G
+
+Морозов Алексей Владимирович
+avl.morozov
+xBh!tbl2
+
+Подколодный Никита Алексеевич
+n.podkolodnyi
+F!T2mD!8
+
+Уткин Мирослав Игоревич
+m.utkin
+^ly2T7uz$
+
+для ТМТП УЭ
+agent_tmtp
+XvN0et!I!2
+
+Бобкова Варвара Александровна
+v.bobkova
+yVMCYN0K-e
+
+Ковеленова Карина Александровна
+k.kovelenova
+m@4_wxLu_o
+
+Михайлов Владимир Сергеевич
+vs.mikhaylov
+HSiVc$r1WB
+
+Кириллов Евгений Николаевич
+e.kirillov
+QM$Qn7BHk
+
+Луженкова Дарья Александровна
+d.luzhenkova
+mM8gq9$H_8Z4
+
+Михайлова Виктория Владимировна
+v.mihaylova
+@b9^S-LpU-g4
+
+
+a.shtyrev
+3b!g%Z$e6b$d
+
+r.beglov
+2CBy!ANuS3N@
+
+a.koshelev
+289G%FLYRBCp
+
+v.zhumahanov
+&qt$ZNAzUzN2
+
+
+Смирнов Виталий Сергеевич
+v.smirnov
+^X1lQY$0vG72
+https://pswd.port.one/l/YhYry0k23rNa78MFLMOKWVhIc3aXRoxtGTe
+
+
+Давыдов Егор Владимирович
+e.davidov
+^ZwzL~nB@7pB
+https://pswd.port.one/l/DEdBsnOeHm5eAopDmGBRQ4cf1ClXAHM1yl7
+
+
+Бурмистров Олег Юрьевич
+o.burmistrov
+WU%rsp-d_5tn
+
+Кривченко Андрей Сергеевич
+a.krivchenko
+v1$F0kB2l9LWPt^%
+
+Митянин Андрей Сергеевич
+a.mityanin
+D8iH^sPXdk~$XtBB
+
+Пустошилов Артем Германович
+a.pustoshilov
+H1$nOrP2Ul@4eRiU
+
+Сокол Даниил Сергеевич
+d.sokol@cplus.ru
+!2umgU@Hboy7jG%y
+
+
+Севостьянова Елена Витальевна
+e.sevostyanova
+VJ7p8qQAFgK&
+
+
+Уткин Владислав Андреевич
+va.utkin@port.one
+^n%y1DfXD_w6
+
+Кушнарёв Александр Юрьевич
+a.kushnarev
+9opJ9i$eml7K
+
+Логачева Марина Валерьевна
+m.logacheva
+6!KN~lcPh&oR
+
+Шафиков Айвар Анверович
+a.shafikov
+o4wuPMo7Q%YG
+
+Наумова Наталия Геннадиевна
+n.naumova
+^YHqRnm9-rg!
+
+Серогодская Наталья Анатольевна
+n.serogodskaya@port.one
+n.serogodskaya
+8ddn5DEju~&9
+
+
+Сальницкий Илья Валерьевич
+i.salnitsky@port.one
+i.salnitsky
+b1bphKV9-0y3
+
+Чефранов Александр Юрьевич
+a.chefranov
+uQarRUP5~j^f
+
+Гришин Игорь Викторович
+iv_Grishin
+np5zN17LY69~
+
+Исламов Руслан Ринатович
+r.islamov
+&75u^Kl$@m$1
+
+Бибик Арина Олеговна
+a.bibik
+x-%T@34VDkm7
+
+Балашов Сергей Алексеевич
+s.balashov
+YIZZ2BdN&lx4
+
+Круглова Ирина Александровна
+i_kruglova
+eVvx1srF5d@X
+
+Дужинский Станислав Валерьевич
+s.duzhinskij
+9WrBL&eFggFw
+
+Кочубей Павел Михайлович
+p.kochubey
+S27bp5@xBY3p
+
+— -
+
+htpasswd /etc/squid/passwords 
+
+Добрый день!
+Логин / пароль:
