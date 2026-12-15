@@ -1,12 +1,18 @@
-# Alt Linux — правила аудита
+# Alt Linux
 
 [Главная](../../README.md)
 
-**Бенчмарк:** Проверки конфигурации ОС Alt Linux на соответствие требованиям нормативных, методических и организационных документов
-
-Всего: **332**.
-
-## Разделы
-
-- [Общие правила Linux (linux_common_rule)](linux-common/README.md) — 264
-- [Правила бенчмарка (rule)](benchmark-rules/README.md) — 68
+| Раздел | Правила |
+|---|---:|
+| [audit](audit/README.md) | 26 |
+| [authentication](authentication/README.md) | 35 |
+| [filesystem](filesystem/README.md) | 22 |
+| [firewall](firewall/README.md) | 3 |
+| [kernel](kernel/README.md) | 24 |
+| [logging](logging/README.md) | 8 |
+| [network](network/README.md) | 18 |
+| [other](other/README.md) | 46 |
+| [packages](packages/README.md) | 54 |
+| [permissions](permissions/README.md) | 46 |
+| [services](services/README.md) | 21 |
+| [ssh](ssh/README.md) | 29 |
