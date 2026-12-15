@@ -1,3 +1,9 @@
+Тнструменты для КБ
+https://cybersectools.com/tools/
+soar
+https://cybersectools.com/tools/iris-soar
+https://github.com/swiftbird07/IRIS-SOAR?ysclid=mx8ljz7oh365189196
+
 Одна групповая политика, чтоб править всеми
 https://securelist.ru/group-policies-in-cyberattacks/111586/?ysclid=mcwyaf44lq107128120
 
