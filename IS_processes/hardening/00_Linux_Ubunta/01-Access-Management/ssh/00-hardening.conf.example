@@ -1,0 +1,18 @@
+# Ubuntu OpenSSH: key-only profile (review before deployment)
+PermitRootLogin no
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+AuthenticationMethods publickey
+AuthorizedKeysFile .ssh/authorized_keys
+MaxAuthTries 3
+LoginGraceTime 30
+MaxSessions 5
+X11Forwarding no
+AllowAgentForwarding no
+AllowTcpForwarding no
+PermitTunnel no
+AllowGroups ssh-users
+StrictModes yes
+LogLevel VERBOSE

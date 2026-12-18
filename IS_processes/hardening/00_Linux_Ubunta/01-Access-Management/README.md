@@ -9,7 +9,8 @@
 - [Настройка SSH](#3-настройка-ssh)
 - [Копирование ключей](#4-копирование-ключей-с-windows)
 - [Проверка подключения](#5-проверка-подключения)
-- [Отключение паролей](#6-отключение-паролей)
+- [Переход только на SSH-ключи](#6-отключение-паролей)
+- [Разделение учётных записей и переход через su](privileged-access.md)
 - [Fail2ban](#7-настройка-fail2ban)
 - [Firewall](#8-настройка-firewall)
 - [Управление доступом](#9-управление-доступом)
@@ -72,6 +73,9 @@ sudo usermod -aG sudo admin01
 ```
 
 Обычным пользователям группу `sudo` не назначать. Также добавьте действующую административную учётную запись в `ssh-users` до включения ограничения `AllowGroups`.
+
+> [!NOTE]
+> Разделы 2–5 показывают первоначальную настройку с возможностью прямого входа admin01. Для целевой схемы с непривилегированным входом используйте [отдельную инструкцию](privileged-access.md): ключ регистрируется у user01, а admin01 не допускается к прямому SSH.
 
 ## 3. Настройка SSH
 
@@ -240,25 +244,128 @@ sudo journalctl -u ssh | grep 'Accepted publickey'
 
 ## 6. Отключение паролей
 
-Только после проверки ключей всех необходимых пользователей измените параметры в `00-hardening.conf`:
+Цель: новые SSH-сессии устанавливаются только после успешной аутентификации публичным ключом. Парольной фразой может быть защищён локальный приватный ключ; она не является паролем учётной записи Ubuntu.
+
+### 6.1. Подготовка и резервная копия
+
+Проверьте доступ через консоль гипервизора, сохраните действующую административную сессию. Для целевой схемы [user01 → su - admin01](privileged-access.md) сначала создайте обе учётные записи, зарегистрируйте ключ user01 и проверьте переход на admin01 вместе с sudo. Не отключайте ещё работающий аварийный доступ.
+
+На Ubuntu:
+
+```bash
+sudo cp -a /etc/ssh "/root/ssh-backup-$(date +%F-%H%M%S)"
+sudo grep -inE '^[[:space:]]*(Include|Match|AllowGroups|AllowUsers|DenyGroups|DenyUsers|PubkeyAuthentication|PasswordAuthentication|KbdInteractiveAuthentication|AuthenticationMethods|AuthorizedKeysFile)[[:space:]]' /etc/ssh/sshd_config /etc/ssh/sshd_config.d/*.conf
+```
+
+Резервная копия содержит приватные ключи хоста, поэтому храните её только в защищённом административном каталоге, не в GitHub. Если дополнительных файлов нет, grep может сообщить об отсутствии совпадающего пути.
+
+На Windows убедитесь, что ключ работает до изменения сервера. Пример для разрешённого пользователя user01 (в схеме прямого административного доступа замените на admin01):
+
+```powershell
+ssh -o IdentitiesOnly=yes -o PreferredAuthentications=publickey -o PasswordAuthentication=no -o KbdInteractiveAuthentication=no -o ControlMaster=no -o ControlPath=none -i ".\env\id_rsa" user01@192.0.2.10
+```
+
+Укажите фактический приватный ключ; для стандартной папки используйте "$env:USERPROFILE\.ssh\id_rsa". Не используйте чужие приватные ключи. При первой сессии сверяйте отпечаток сервера.
+
+### 6.2. Итоговая конфигурация
+
+Редактируйте существующий файл, не создавайте конфликтующие копии:
+
+```bash
+sudo nano /etc/ssh/sshd_config.d/00-hardening.conf
+```
+
+Полный шаблон [00-hardening.conf.example](ssh/00-hardening.conf.example):
 
 ```ini
+PermitRootLogin no
+PermitEmptyPasswords no
 PubkeyAuthentication yes
 PasswordAuthentication no
 KbdInteractiveAuthentication no
 AuthenticationMethods publickey
-PermitRootLogin no
 AuthorizedKeysFile .ssh/authorized_keys
+MaxAuthTries 3
+LoginGraceTime 30
+MaxSessions 5
+X11Forwarding no
+AllowAgentForwarding no
+AllowTcpForwarding no
+PermitTunnel no
+AllowGroups ssh-users
+StrictModes yes
+LogLevel VERBOSE
 ```
 
-Остальные параметры раздела 3 сохраните. Для инфраструктуры с SSH MFA требуется отдельная конфигурация; вход по ключу сам по себе не является MFA.
+| Параметр | Назначение |
+|---|---|
+| PubkeyAuthentication yes | Разрешить аутентификацию по ключу |
+| PasswordAuthentication no | Запретить SSH-метод password |
+| KbdInteractiveAuthentication no | Запретить keyboard-interactive |
+| AuthenticationMethods publickey | Требовать успешную аутентификацию по ключу |
+| AuthorizedKeysFile .ssh/authorized_keys | Файл разрешённых ключей относительно домашнего каталога |
+| AllowGroups ssh-users | Ограничить вход участниками группы |
+
+Не заменяйте действующие параметры сертификатной аутентификации, PAM/MFA или централизованных ключей вслепую. Этот профиль рассчитан на локальные учётные записи и authorized_keys. Для схемы с su добавьте DenyUsers admin01 согласно отдельной инструкции.
+
+### 6.3. Проверка и применение
+
+OpenSSH обычно использует первое значение параметра; блоки Match могут менять эффективные настройки для конкретного подключения. Проверьте конфигурацию до её применения:
+
+```bash
+sudo sshd -t
+sudo sshd -T | grep -E '^(pubkeyauthentication|passwordauthentication|kbdinteractiveauthentication|authenticationmethods|permitrootlogin|allowgroups|denyusers|authorizedkeysfile) '
+sudo sshd -T -C user=user01,host=client,addr=192.0.2.20,laddr=192.0.2.10,lport=22 | grep -E '^(pubkeyauthentication|passwordauthentication|kbdinteractiveauthentication|authenticationmethods|permitrootlogin|allowgroups|denyusers|authorizedkeysfile) '
+```
+
+Замените параметры подключения фактическими, включая IP после NAT/PAM; повторите для всех соответствующих Match. Ожидаемые ключевые значения:
+
+```text
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+authenticationmethods publickey
+permitrootlogin no
+allowgroups ssh-users
+```
+
+Только при успешной проверке:
 
 ```bash
 sudo sshd -t && sudo systemctl reload ssh
-sudo sshd -T | grep -E 'pubkeyauthentication|passwordauthentication|kbdinteractiveauthentication|authenticationmethods|permitrootlogin|allowgroups'
 ```
 
-Проверьте вход в новой сессии, не закрывая старую.
+### 6.4. Проверки после изменения
+
+Из нового окна Windows повторите позитивный тест из 6.1. Затем проверьте, что пароль не предлагается:
+
+```powershell
+ssh -o PubkeyAuthentication=no -o PreferredAuthentications=password,keyboard-interactive -o ControlMaster=no -o ControlPath=none user01@192.0.2.10
+```
+
+Ожидается отказ (обычно Permission denied (publickey)), без запроса пароля Linux. Тайм-аут или сетевой отказ не подтверждает запрет пароля. Не повторяйте отрицательные тесты многократно: Fail2ban может временно заблокировать адрес. Проверьте журнал:
+
+```bash
+sudo journalctl -u ssh --since "10 minutes ago" --no-pager
+sudo fail2ban-client status sshd
+```
+
+Новый вход должен работать, журнал должен подтверждать Accepted publickey. Лишь после этого закройте старую сессию.
+
+### 6.5. Откат
+
+При ошибке восстановите изменённые файлы из созданной резервной копии через сохранённую административную сессию или консоль, удалите только созданные в рамках изменения новые drop-in (если их не было в исходной конфигурации), затем выполните:
+
+```bash
+sudo sshd -t && sudo systemctl reload ssh
+```
+
+Проверьте новую сессию. Не откатывайте всю директорию с ключами хоста без необходимости. Не включайте парольный вход как постоянное решение.
+
+> [!IMPORTANT]
+> Отключение парольной аутентификации SSH не блокирует локальный пароль пользователя, используемый su или sudo. Не выполняйте passwd -l admin01, если требуется su с паролем admin01. Вход по ключу сам по себе не является MFA.
+
+Источники: [Ubuntu OpenSSH](https://documentation.ubuntu.com/server/how-to/security/openssh-server/), [OpenSSH sshd_config](https://man.openbsd.org/sshd_config), [OpenSSH sshd](https://man.openbsd.org/sshd).
 
 ## 7. Настройка Fail2ban
 
@@ -473,6 +580,7 @@ flowchart LR
 - [ ] Отпечатки ключей проверены.
 - [ ] Подключение по ключам проверено в новой сессии.
 - [ ] Парольная аутентификация и прямой вход root запрещены.
+- [ ] При разделении учётных записей: прямой SSH admin01 запрещён, переход su и sudo проверен, события аудита поступают.
 - [ ] Ограничения перенаправления проверены на совместимость с PAM.
 - [ ] Fail2ban запущен, jail sshd активен, исключения проверены.
 - [ ] Проверены сетевые ограничения и контролируемая блокировка.
