@@ -1,0 +1,5381 @@
+[
+  {
+    "title": "Аудит блокировки учётных записей при неудачных попытках входа",
+    "documentation": "os/windows/audit/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит входа в систему",
+    "documentation": "os/windows/audit/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит выхода из системы",
+    "documentation": "os/windows/audit/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит детализированного доступа к общим файлам",
+    "documentation": "os/windows/audit/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит доступа к общим файлам",
+    "documentation": "os/windows/audit/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит драйвера IPsec",
+    "documentation": "os/windows/audit/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит изменений политики авторизации",
+    "documentation": "os/windows/audit/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит изменений политики аудита",
+    "documentation": "os/windows/audit/rule-0008.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит изменений политики аутентификации",
+    "documentation": "os/windows/audit/rule-0009.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит изменений правил брандмауэра на уровне MPSSVC",
+    "documentation": "os/windows/audit/rule-0010.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит изменений состояния безопасности системы",
+    "documentation": "os/windows/audit/rule-0011.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит использования критически важных привилегий",
+    "documentation": "os/windows/audit/rule-0012.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит проверки учётных данных",
+    "documentation": "os/windows/audit/rule-0013.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит прочих системных событий",
+    "documentation": "os/windows/audit/rule-0014.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит прочих событий входа и выхода из системы",
+    "documentation": "os/windows/audit/rule-0015.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит прочих событий доступа к объектам",
+    "documentation": "os/windows/audit/rule-0016.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит прочих событий изменения политик безопасности",
+    "documentation": "os/windows/audit/rule-0017.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит расширений системы безопасности",
+    "documentation": "os/windows/audit/rule-0018.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит создания процессов",
+    "documentation": "os/windows/audit/rule-0019.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит специальных входов в систему",
+    "documentation": "os/windows/audit/rule-0020.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит управления группами безопасности",
+    "documentation": "os/windows/audit/rule-0021.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит управления группами приложений",
+    "documentation": "os/windows/audit/rule-0022.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит управления учётными записями пользователей",
+    "documentation": "os/windows/audit/rule-0023.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Аудит целостности системы",
+    "documentation": "os/windows/audit/rule-0024.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Расширенная политика аудита"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права генерации событий аудита безопасности",
+    "documentation": "os/windows/audit/rule-0025.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права управления аудитом и журналом безопасности",
+    "documentation": "os/windows/audit/rule-0026.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Принудительное применение настроек подкатегорий политики аудита",
+    "documentation": "os/windows/audit/rule-0027.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "SCENoApplyLegacyAuditPolicy",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение обязательного запроса пароля при подключении",
+    "documentation": "os/windows/authentication/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fPromptForPassword",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение проверки сложности паролей",
+    "documentation": "os/windows/authentication/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика паролей"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение режима одобрения администратора для встроенной учётной записи администратора",
+    "documentation": "os/windows/authentication/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "FilterAdministratorToken",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет анонимного перечисления учётных записей SAM",
+    "documentation": "os/windows/authentication/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "RestrictAnonymousSAM",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет анонимного перечисления учётных записей SAM и общих ресурсов",
+    "documentation": "os/windows/authentication/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "DisableDomainCreds",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет отправки незашифрованных паролей на сторонние SMB-серверы",
+    "documentation": "os/windows/authentication/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters",
+        "name": "EnablePlainTextPassword",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет сохранения паролей при подключении",
+    "documentation": "os/windows/authentication/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "DisablePasswordSaving",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет сохранения учётных данных WinRM при использовании RunAs",
+    "documentation": "os/windows/authentication/rule-0008.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\WinRM\\Service",
+        "name": "DisableRunAs",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет сохранения хэша LAN Manager при смене пароля",
+    "documentation": "os/windows/authentication/rule-0009.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
+        "name": "NoLmHash",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет хранения паролей и учётных данных для сетевой аутентификации",
+    "documentation": "os/windows/authentication/rule-0010.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "DisableDomainCreds",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет хранения паролей с использованием обратимого шифрования",
+    "documentation": "os/windows/authentication/rule-0011.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика паролей"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка времени сброса счётчика блокировки учётной записи",
+    "documentation": "os/windows/authentication/rule-0012.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика блокировки"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка длительности блокировки учётной записи после неудачных попыток входа",
+    "documentation": "os/windows/authentication/rule-0013.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика блокировки"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка максимального срока действия пароля",
+    "documentation": "os/windows/authentication/rule-0014.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка модели безопасности для локальных учётных записей",
+    "documentation": "os/windows/authentication/rule-0015.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "ForceGuest",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка порога блокировки учётной записи при неудачных попытках входа",
+    "documentation": "os/windows/authentication/rule-0016.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика блокировки"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка уведомления пользователя о необходимости смены пароля",
+    "documentation": "os/windows/authentication/rule-0017.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "name": "PasswordExpiryWarning",
+        "view": "Registry64",
+        "expected": {
+          "operator": "range",
+          "values": [
+            5,
+            14
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка уровня аутентификации менеджера локальной сети (LAN Manager)",
+    "documentation": "os/windows/authentication/rule-0018.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Lsa",
+        "name": "LmCompatibilityLevel",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            5
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Ограничение входа через службу удалённых рабочих столов",
+    "documentation": "os/windows/authentication/rule-0019.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение использования пустых паролей при входе в систему",
+    "documentation": "os/windows/authentication/rule-0020.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "LimitBlankPasswordUse",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Ограничение максимального срока действия пароля",
+    "documentation": "os/windows/authentication/rule-0021.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика паролей"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права имперсонации клиента после аутентификации",
+    "documentation": "os/windows/authentication/rule-0022.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение срока действия пароля учётной записи компьютера",
+    "documentation": "os/windows/authentication/rule-0023.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
+        "name": "MaximumPasswordAge",
+        "view": "Registry64",
+        "expected": {
+          "operator": "range",
+          "values": [
+            1,
+            30
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение аутентификации WDigest",
+    "documentation": "os/windows/authentication/rule-0024.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest",
+        "name": "UseLogonCredential",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение аутентификации по схеме Digest",
+    "documentation": "os/windows/authentication/rule-0025.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение гостевой учётной записи",
+    "documentation": "os/windows/authentication/rule-0026.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Учетная запись / SID"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение использования онлайн-идентификаторов при аутентификации PKU2U",
+    "documentation": "os/windows/authentication/rule-0027.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение клиентов при окончании разрешённого времени входа",
+    "documentation": "os/windows/authentication/rule-0028.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "EnableForcedLogoff",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение кнопки отображения пароля",
+    "documentation": "os/windows/authentication/rule-0029.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение отображения административных учётных записей при повышении прав",
+    "documentation": "os/windows/authentication/rule-0030.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Переименование гостевой учётной записи",
+    "documentation": "os/windows/authentication/rule-0031.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Разрешение SID"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Переименование учётной записи администратора",
+    "documentation": "os/windows/authentication/rule-0032.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Разрешение SID"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Применение ограничений контроля учётных записей (UAC) для локальных входов по сети",
+    "documentation": "os/windows/authentication/rule-0033.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "LocalAccountTokenFilterPolicy",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Принудительное завершение сеанса при истечении разрешённых часов входа",
+    "documentation": "os/windows/authentication/rule-0034.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "EnableForcedLogoff",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Принудительное использование истории паролей",
+    "documentation": "os/windows/authentication/rule-0035.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика паролей"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Требование аутентификации пользователей при удалённых подключениях с использованием NLA",
+    "documentation": "os/windows/authentication/rule-0036.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "UserAuthentication",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Требование пароля при выходе компьютера из спящего режима (подключён к сети)",
+    "documentation": "os/windows/authentication/rule-0037.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Требование пароля при выходе компьютера из спящего режима (работа от батареи)",
+    "documentation": "os/windows/authentication/rule-0038.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Установление минимального срока действия пароля",
+    "documentation": "os/windows/authentication/rule-0039.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика паролей"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Установление минимальной длины пароля",
+    "documentation": "os/windows/authentication/rule-0040.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Политика паролей"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение брандмауэра Windows для доменного профиля",
+    "documentation": "os/windows/firewall/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\WindowsFirewall\\DomainProfile",
+        "name": "EnableFirewall",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение брандмауэра Windows для общедоступного профиля",
+    "documentation": "os/windows/firewall/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение брандмауэра Windows для частного профиля",
+    "documentation": "os/windows/firewall/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение применения локальных правил брандмауэра в общедоступном профиле",
+    "documentation": "os/windows/firewall/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение уведомлений о событиях брандмауэра для доменного профиля",
+    "documentation": "os/windows/firewall/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\WindowsFirewall\\DomainProfile",
+        "name": "DisableNotifications",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение уведомлений о событиях брандмауэра для общедоступного профиля",
+    "documentation": "os/windows/firewall/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение уведомлений о событиях брандмауэра для частного профиля",
+    "documentation": "os/windows/firewall/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ведение журнала отброшенных пакетов в доменном профиле",
+    "documentation": "os/windows/logging/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ведение журнала отброшенных пакетов в общедоступном профиле",
+    "documentation": "os/windows/logging/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ведение журнала отброшенных пакетов в частном профиле",
+    "documentation": "os/windows/logging/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ведение журнала успешных подключений в доменном профиле",
+    "documentation": "os/windows/logging/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ведение журнала успешных подключений в общедоступном профиле",
+    "documentation": "os/windows/logging/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ведение журнала успешных подключений в частном профиле",
+    "documentation": "os/windows/logging/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение журналирования блоков сценариев PowerShell",
+    "documentation": "os/windows/logging/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging",
+        "name": "EnableScriptBlockLogging",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Завершение работы системы при невозможности ведения журнала безопасности",
+    "documentation": "os/windows/logging/rule-0008.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "CrashOnAuditFail",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка максимального размера журнала безопасности",
+    "documentation": "os/windows/logging/rule-0009.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\Security",
+        "name": "MaxSize",
+        "view": "Registry64",
+        "expected": {
+          "operator": "min",
+          "values": [
+            196608
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка максимального размера журнала событий приложения",
+    "documentation": "os/windows/logging/rule-0010.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\Application",
+        "name": "MaxSize",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка максимального размера журнала установки",
+    "documentation": "os/windows/logging/rule-0011.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\Setup",
+        "name": "MaxSize",
+        "view": "Registry64",
+        "expected": {
+          "operator": "min",
+          "values": [
+            32768
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка максимального размера системного журнала",
+    "documentation": "os/windows/logging/rule-0012.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\System",
+        "name": "MaxSize",
+        "view": "Registry64",
+        "expected": {
+          "operator": "min",
+          "values": [
+            32768
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка порога предупреждения для журнала событий безопасности",
+    "documentation": "os/windows/logging/rule-0013.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\Eventlog\\Security",
+        "name": "WarningLevel",
+        "view": "Registry64",
+        "expected": {
+          "operator": "max",
+          "values": [
+            90
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка размера журнала брандмауэра для доменного профиля",
+    "documentation": "os/windows/logging/rule-0014.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка размера журнала брандмауэра для общедоступного профиля",
+    "documentation": "os/windows/logging/rule-0015.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка размера журнала брандмауэра для частного профиля",
+    "documentation": "os/windows/logging/rule-0016.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение автоматического управления журналом безопасности при переполнении",
+    "documentation": "os/windows/logging/rule-0017.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\Security",
+        "name": "Retention",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение автоматического управления журналом событий при достижении максимального размера",
+    "documentation": "os/windows/logging/rule-0018.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\Application",
+        "name": "Retention",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение автоматического управления журналом установки при переполнении",
+    "documentation": "os/windows/logging/rule-0019.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\Setup",
+        "name": "Retention",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение автоматического управления системным журналом при переполнении",
+    "documentation": "os/windows/logging/rule-0020.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\EventLog\\System",
+        "name": "Retention",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка количества повторных передач неподтверждённых данных (IPv4)",
+    "documentation": "os/windows/network/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+        "name": "TcpMaxDataRetransmissions",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            3
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка количества повторных передач неподтверждённых данных (IPv6)",
+    "documentation": "os/windows/network/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\TCPIP6\\Parameters",
+        "name": "TcpMaxDataRetransmissions",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            3
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Обязательная цифровая подпись сообщений для сетевого клиента Microsoft",
+    "documentation": "os/windows/network/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters",
+        "name": "RequireSecuritySignature",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Обязательная цифровая подпись сообщений для сетевого сервера Microsoft",
+    "documentation": "os/windows/network/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "RequireSecuritySignature",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение IPv6",
+    "documentation": "os/windows/network/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\TCPIP6\\Parameters",
+        "name": "DisabledComponents",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            255
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение службы одноранговых сетей Microsoft Peer-to-Peer",
+    "documentation": "os/windows/network/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Требование повышения прав для доменных пользователей при изменении сетевого расположения",
+    "documentation": "os/windows/network/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\Network Connections",
+        "name": "NC_StdDomainUserSetLocation",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Блокировка входящих подключений для доменного профиля",
+    "documentation": "os/windows/other/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\WindowsFirewall\\DomainProfile",
+        "name": "DefaultInboundAction",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Блокировка входящих подключений для общедоступного профиля",
+    "documentation": "os/windows/other/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Блокировка входящих подключений для частного профиля",
+    "documentation": "os/windows/other/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Виртуализация отказов записи в файлы и реестр в контексте пользователя",
+    "documentation": "os/windows/other/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "EnableVirtualization",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение автоматического обновления системы",
+    "documentation": "os/windows/other/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+        "name": "NoAutoUpdate",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение безопасного режима поиска DLL",
+    "documentation": "os/windows/other/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager",
+        "name": "SafeDllSearchMode",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение завершения работы при повреждении кучи памяти",
+    "documentation": "os/windows/other/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение записи командной строки при создании процессов",
+    "documentation": "os/windows/other/rule-0008.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit",
+        "name": "ProcessCreationIncludeCmdLine_Enabled",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение защиты от перезаписи структурных исключений (SEHOP)",
+    "documentation": "os/windows/other/rule-0009.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Session Manager\\kernel",
+        "name": "DisableExceptionChainValidation",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение защищённого режима для оболочки Windows",
+    "documentation": "os/windows/other/rule-0010.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+        "name": "PreXPSP2ShellProtocolBehavior",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Включение клиента синхронизации времени Windows NTP Client",
+    "documentation": "os/windows/other/rule-0011.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение транскрибирования сессий PowerShell",
+    "documentation": "os/windows/other/rule-0012.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Включение фонового обновления групповых политик",
+    "documentation": "os/windows/other/rule-0013.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "DisableBkGndGroupPolicy",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет автоматического воспроизведения для нетомных устройств",
+    "documentation": "os/windows/other/rule-0014.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет анонимного доступа к именованным каналам",
+    "documentation": "os/windows/other/rule-0015.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "NullSessionPipes",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет анонимного доступа к общим ресурсам",
+    "documentation": "os/windows/other/rule-0016.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "NullSessionShares",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет анонимного перевода идентификаторов SID в имена пользователей",
+    "documentation": "os/windows/other/rule-0017.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "WMI"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет выполнения команд автозапуска",
+    "documentation": "os/windows/other/rule-0018.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+        "name": "NoAutorun",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет доступа к мастерам Windows Connect Now",
+    "documentation": "os/windows/other/rule-0019.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет загрузки вложенных объектов в сообщениях",
+    "documentation": "os/windows/other/rule-0020.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет загрузки кодеков из внешних источников",
+    "documentation": "os/windows/other/rule-0021.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет закрепления страниц в памяти",
+    "documentation": "os/windows/other/rule-0022.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет изменения меток безопасности объектов",
+    "documentation": "os/windows/other/rule-0023.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет использования OneDrive для хранения файлов",
+    "documentation": "os/windows/other/rule-0024.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет перенаправления COM-портов",
+    "documentation": "os/windows/other/rule-0025.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fDisableCcm",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет перенаправления LPT-портов",
+    "documentation": "os/windows/other/rule-0026.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fDisableLPT",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет перенаправления Plug and Play-устройств",
+    "documentation": "os/windows/other/rule-0027.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fDisablePNPRedir",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет перенаправления локальных дисков",
+    "documentation": "os/windows/other/rule-0028.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fDisableCdm",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет пользователям совместного доступа к файлам в их профилях",
+    "documentation": "os/windows/other/rule-0029.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет создания объектов токенов",
+    "documentation": "os/windows/other/rule-0030.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет создания постоянных общих объектов",
+    "documentation": "os/windows/other/rule-0031.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запуск всех администраторов в режиме одобрения действий (Admin Approval Mode)",
+    "documentation": "os/windows/other/rule-0032.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "EnableLUA",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Использование цифрового шифрования данных защищённого канала",
+    "documentation": "os/windows/other/rule-0033.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
+        "name": "SealSecureChannel",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Использование цифровой подписи данных защищённого канала",
+    "documentation": "os/windows/other/rule-0034.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
+        "name": "SignSecureChannel",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка времени до окончания льготного периода блокировки экрана",
+    "documentation": "os/windows/other/rule-0035.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "name": "ScreenSaverGracePeriod",
+        "view": "Registry64",
+        "expected": {
+          "operator": "max",
+          "values": [
+            5
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка времени простоя до приостановки сеанса сервера Microsoft Network",
+    "documentation": "os/windows/other/rule-0036.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "AutoDisconnect",
+        "view": "Registry64",
+        "expected": {
+          "operator": "max",
+          "values": [
+            15
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка заголовка окна сообщения при входе в систему",
+    "documentation": "os/windows/other/rule-0037.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "LegalNoticeCaption",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка лимита времени для отключённых сеансов",
+    "documentation": "os/windows/other/rule-0038.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "MaxDisconnectionTime",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            60000
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка минимального уровня защиты сеанса NTLM SSP для клиентов",
+    "documentation": "os/windows/other/rule-0039.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Lsa\\MSV1_0",
+        "name": "NtlmMinClientSec",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            537395200
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка минимального уровня защиты сеанса для серверов NTLM SSP",
+    "documentation": "os/windows/other/rule-0040.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Control\\Lsa\\MSV1_0",
+        "name": "NtlmMinServerSec",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            537395200
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка обработки политик реестра при фоновом обновлении",
+    "documentation": "os/windows/other/rule-0041.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка поведения запроса повышения прав для администраторов в режиме одобрения действий",
+    "documentation": "os/windows/other/rule-0042.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "ConsentPromptBehaviorAdmin",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка поведения запроса повышения прав для стандартных пользователей",
+    "documentation": "os/windows/other/rule-0043.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "ConsentPromptBehaviorUser",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка поведения при извлечении смарт-карты",
+    "documentation": "os/windows/other/rule-0044.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "name": "ScRemoveOption",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка политики Encryption Oracle Remediation",
+    "documentation": "os/windows/other/rule-0045.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка текстового сообщения для пользователей при входе в систему",
+    "documentation": "os/windows/other/rule-0046.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "LegalNoticeText",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка типа узла NetBIOS на P-node",
+    "documentation": "os/windows/other/rule-0047.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\NetBT\\Parameters",
+        "name": "NodeType",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            2
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка типов шифрования, разрешённых для Kerberos",
+    "documentation": "os/windows/other/rule-0048.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка требований к подписи клиента LDAP",
+    "documentation": "os/windows/other/rule-0049.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "D Basic"
+    ],
+    "object_types": [],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Настройка уровня шифрования клиентских подключений RDP",
+    "documentation": "os/windows/other/rule-0050.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "MinEncryptionLevel",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            3
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Обнаружение установок приложений и запрос повышения прав",
+    "documentation": "os/windows/other/rule-0051.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "EnableInstallerDetection",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Обязательное использование комбинации CTRL+ALT+DEL при входе в систему",
+    "documentation": "os/windows/other/rule-0052.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "DisableCAD",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Обязательное использование цифрового шифрования или подписи данных защищённого канала в домене",
+    "documentation": "os/windows/other/rule-0053.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
+        "name": "RequireSignOrSeal",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Ограничение доступа к Credential Manager как доверенному вызывающему процессу",
+    "documentation": "os/windows/other/rule-0054.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение доступа неаутентифицированных RPC-клиентов",
+    "documentation": "os/windows/other/rule-0055.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение количества кэшируемых входов в систему при недоступности контроллера домена",
+    "documentation": "os/windows/other/rule-0056.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "name": "CachedLogonsCount",
+        "view": "Registry64",
+        "expected": null,
+        "observed_type": null
+      }
+    ],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права владения файлами и другими объектами",
+    "documentation": "os/windows/other/rule-0057.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права восстановления файлов и каталогов",
+    "documentation": "os/windows/other/rule-0058.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права выполнения действий от имени операционной системы",
+    "documentation": "os/windows/other/rule-0059.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права выполнения задач обслуживания томов",
+    "documentation": "os/windows/other/rule-0060.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права загрузки и выгрузки драйверов устройств",
+    "documentation": "os/windows/other/rule-0061.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права замены маркера уровня процесса",
+    "documentation": "os/windows/other/rule-0062.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права изменения квот памяти для процессов",
+    "documentation": "os/windows/other/rule-0063.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права изменения переменных микропрограммы (firmware)",
+    "documentation": "os/windows/other/rule-0064.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права изменения системного времени",
+    "documentation": "os/windows/other/rule-0065.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права на удалённое завершение работы системы",
+    "documentation": "os/windows/other/rule-0066.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права отладки программ",
+    "documentation": "os/windows/other/rule-0067.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права профилирования отдельных процессов",
+    "documentation": "os/windows/other/rule-0068.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права профилирования производительности системы",
+    "documentation": "os/windows/other/rule-0069.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права резервного копирования файлов и каталогов",
+    "documentation": "os/windows/other/rule-0070.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права создания глобальных объектов",
+    "documentation": "os/windows/other/rule-0071.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Ограничение права создания файла подкачки",
+    "documentation": "os/windows/other/rule-0072.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение автозапуска на всех дисках",
+    "documentation": "os/windows/other/rule-0073.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+        "name": "NoDriveTypeAutoRun",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            255
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение блокировки перезапуска при активных пользователях во время обновлений",
+    "documentation": "os/windows/other/rule-0074.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+        "name": "NoAutoRebootWithLoggedOnUsers",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение возможности пользовательского управления установкой приложений",
+    "documentation": "os/windows/other/rule-0075.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\Installer",
+        "name": "EnableUserControl",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение драйвера клиента SMBv1",
+    "documentation": "os/windows/other/rule-0076.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение загрузки драйверов принтеров через HTTP",
+    "documentation": "os/windows/other/rule-0077.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение загрузки компонентов для веб-публикации и онлайн-заказов",
+    "documentation": "os/windows/other/rule-0078.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\Explorer",
+        "name": "NoWebServices",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение индексирования зашифрованных файлов",
+    "documentation": "os/windows/other/rule-0079.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение интерактивного взаимодействия MSDT с поставщиком поддержки",
+    "documentation": "os/windows/other/rule-0080.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение мастера подключения к Интернету при обращении к Microsoft.com",
+    "documentation": "os/windows/other/rule-0081.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение обмена данными персонализации рукописного ввода",
+    "documentation": "os/windows/other/rule-0082.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение обновления файлов содержимого помощника поиска",
+    "documentation": "os/windows/other/rule-0083.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение обработки ICMP-редиректов для маршрутов, созданных OSPF",
+    "documentation": "os/windows/other/rule-0084.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+        "name": "EnableICMPRedirect",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение отката сеансов LocalSystem к NULL-сессиям",
+    "documentation": "os/windows/other/rule-0085.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa\\MSV1_0",
+        "name": "AllowNullSessionFallback",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение отчётов об ошибках распознавания рукописного ввода",
+    "documentation": "os/windows/other/rule-0086.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение печати по протоколу HTTP",
+    "documentation": "os/windows/other/rule-0087.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение предоставления удалённой помощи по запросу",
+    "documentation": "os/windows/other/rule-0088.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fAllowUnsolicited",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение применения локальных правил безопасности подключений в общедоступном профиле",
+    "documentation": "os/windows/other/rule-0089.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение программы улучшения качества обслуживания Windows",
+    "documentation": "os/windows/other/rule-0090.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение программы улучшения качества обслуживания Windows Messenger",
+    "documentation": "os/windows/other/rule-0091.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение программы улучшения справочных материалов",
+    "documentation": "os/windows/other/rule-0092.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение регистрации на сайте Microsoft при обращении к Microsoft.com",
+    "documentation": "os/windows/other/rule-0093.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение сбора данных производительности (PerfTrack)",
+    "documentation": "os/windows/other/rule-0094.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение сервера SMBv1",
+    "documentation": "os/windows/other/rule-0095.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+        "name": "SMB1",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение удалённого доступа через Remote Shell",
+    "documentation": "os/windows/other/rule-0096.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\WinRM\\Service\\WinRS",
+        "name": "AllowRemoteShellAccess",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение удалённого управления сервером через WinRM",
+    "documentation": "os/windows/other/rule-0097.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\WinRM\\Service",
+        "name": "AllowAutoConfig",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение участия в программе Microsoft MAPS",
+    "documentation": "os/windows/other/rule-0098.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение функции Data Execution Prevention для проводника Windows",
+    "documentation": "os/windows/other/rule-0099.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение функции запрошенной удалённой помощи",
+    "documentation": "os/windows/other/rule-0100.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fAllowToGetHelp",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Переключение на защищённый рабочий стол при запросе повышения прав",
+    "documentation": "os/windows/other/rule-0101.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "PromptOnSecureDesktop",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Повышение прав только для приложений UIAccess из защищённых каталогов",
+    "documentation": "os/windows/other/rule-0102.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "name": "EnableSecureUIAPaths",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Принудительная обработка политик реестра при отсутствии изменений",
+    "documentation": "os/windows/other/rule-0103.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Сохранение информации о зонах безопасности в прикреплённых файлах",
+    "documentation": "os/windows/other/rule-0104.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Требование защищённой RPC-коммуникации",
+    "documentation": "os/windows/other/rule-0105.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "fEncryptRPCTraffic",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Требование использования конкретного уровня защиты для удалённых RDP-подключений",
+    "documentation": "os/windows/other/rule-0106.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "SecurityLayer",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            2
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Требование использования надёжного ключа сеанса для защищённого канала",
+    "documentation": "os/windows/other/rule-0107.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
+        "name": "RequireStrongKey",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Требование нечувствительности к регистру для не-Windows подсистем",
+    "documentation": "os/windows/other/rule-0108.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Session Manager\\Kernel",
+        "name": "ObCaseInsensitive",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Уведомление антивирусных программ при открытии вложений",
+    "documentation": "os/windows/other/rule-0109.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Запрет установки и настройки мостов сетей в доменной сети",
+    "documentation": "os/windows/packages/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows\\Network Connections",
+        "name": "NC_AllowNetBridge_NLA",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Запрет установки пользователями драйверов принтеров",
+    "documentation": "os/windows/packages/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Print\\Providers\\LanMan Print Services\\Servers",
+        "name": "AddPrinterDrivers",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Настройка ежедневной установки обновлений",
+    "documentation": "os/windows/packages/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\WindowsUpdate\\AU",
+        "name": "ScheduledInstallDay",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Ограничение права входа в систему как пакетного задания",
+    "documentation": "os/windows/packages/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Назначение прав пользователя"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  },
+  {
+    "title": "Отключение маршрутизации пакетов по исходному адресу (IPv4)",
+    "documentation": "os/windows/packages/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Tcpip\\Parameters",
+        "name": "DisableIPSourceRouting",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            2
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение маршрутизации пакетов по исходному адресу (IPv6)",
+    "documentation": "os/windows/packages/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Tcpip6\\Parameters",
+        "name": "DisableIPSourceRouting",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            2
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение установки с повышенными привилегиями",
+    "documentation": "os/windows/packages/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\Installer",
+        "name": "AlwaysInstallElevated",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение многоадресного разрешения имён (Multicast Name Resolution)",
+    "documentation": "os/windows/permissions/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\DNSClient",
+        "name": "EnableMulticast",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение применения разрешений Everyone для анонимных пользователей",
+    "documentation": "os/windows/permissions/rule-0002.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "EveryoneIncludesAnonymous",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение автоматического изменения пароля учётной записи компьютера в домене",
+    "documentation": "os/windows/permissions/rule-0003.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
+        "name": "DisablePasswordChange",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение игнорирования запросов NetBIOS на освобождение имён, кроме от серверов WINS",
+    "documentation": "os/windows/permissions/rule-0004.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\NetBT\\Parameters",
+        "name": "NoNameReleaseOnDemand",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение локальной системе использовать идентификатор компьютера для NTLM-аутентификации",
+    "documentation": "os/windows/permissions/rule-0005.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Lsa",
+        "name": "UseMachineId",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение очистки временных каталогов при выходе из системы",
+    "documentation": "os/windows/permissions/rule-0006.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SOFTWARE\\Policies\\Microsoft\\Windows NT\\Terminal Services",
+        "name": "DeleteTempDirsOnExit",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение появления окна безопасности для сценариев Windows Installer",
+    "documentation": "os/windows/permissions/rule-0007.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "Software\\Policies\\Microsoft\\Windows\\Installer",
+        "name": "SafeForScripting",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            0
+          ]
+        },
+        "observed_type": null
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение цифровой подписи сообщений для сетевого клиента Microsoft при согласии сервера",
+    "documentation": "os/windows/permissions/rule-0008.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters",
+        "name": "EnableSecuritySignature",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Разрешение цифровой подписи сообщений для сетевого сервера Microsoft при согласии клиента",
+    "documentation": "os/windows/permissions/rule-0009.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Services\\LanManServer\\Parameters",
+        "name": "EnableSecuritySignature",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Усиление прав доступа к внутренним системным объектам",
+    "documentation": "os/windows/permissions/rule-0010.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 117",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [
+      {
+        "key": "System\\CurrentControlSet\\Control\\Session Manager",
+        "name": "ProtectionMode",
+        "view": "Registry64",
+        "expected": {
+          "operator": "eq",
+          "values": [
+            1
+          ]
+        },
+        "observed_type": "DWORD"
+      }
+    ],
+    "mode": "registry_numeric"
+  },
+  {
+    "title": "Отключение службы определения местоположения",
+    "documentation": "os/windows/services/rule-0001.md",
+    "profiles": [
+      "ФСТЭК № 21",
+      "ФСТЭК № 31",
+      "ФСТЭК № 239",
+      "C Basic",
+      "D Basic",
+      "KSC"
+    ],
+    "object_types": [
+      "Реестр Windows"
+    ],
+    "registry": [],
+    "mode": "manual_review"
+  }
+]
